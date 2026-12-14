@@ -5,367 +5,495 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Términos y privacidad — DianaLive</title>
   <meta name="description" content="Términos y condiciones y política de privacidad de la app DianaLive para Android.">
-  <meta name="theme-color" content="#10151d">
+  <meta name="theme-color" content="#24135c">
+  <meta property="og:title" content="Términos y privacidad — DianaLive">
+  <meta property="og:description" content="Reglas de uso y datos de la app DianaLive para Android.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236d4aff'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%23fff'%3EDL%3C/text%3E%3C/svg%3E">
   <style>
-:root {
-  color-scheme: light dark;
-  --bg: #fdf8ee;
-  --panel: #ffffff;
-  --text: #10151d;
-  --muted: #596273;
-  --accent: #b77900;
-  --line: #e5ddcc;
-  --nav: #10151d;
-  --nav-text: #fdf8ee;
-}
-
-@media (prefers-color-scheme: dark) {
   :root {
-    --bg: #11151c;
-    --panel: #181e27;
-    --text: #f3f0e8;
-    --muted: #b9c0cc;
-    --accent: #ffc857;
-    --line: #2b3442;
-    --nav: #0a0d12;
-    --nav-text: #f3f0e8;
-  }
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  line-height: 1.65;
-}
-
-a {
-  color: var(--accent);
-  text-underline-offset: 0.18em;
-}
-
-a:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 3px;
-  border-radius: 3px;
-}
-
-.site-header {
-  background: var(--nav);
-  color: var(--nav-text);
-  border-bottom: 4px solid #ffc857;
-}
-
-.site-header__inner,
-.page,
-.site-footer__inner {
-  width: min(100% - 32px, 860px);
-  margin-inline: auto;
-}
-
-.site-header__inner {
-  padding: 22px 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-
-.brand {
-  color: var(--nav-text);
-  text-decoration: none;
-  font-weight: 750;
-  letter-spacing: 0.01em;
-  font-size: 1.15rem;
-}
-
-.brand span {
-  color: #ffc857;
-}
-
-.header-nav {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-  font-size: 0.92rem;
-}
-
-.header-nav a {
-  color: var(--nav-text);
-  opacity: 0.82;
-  text-decoration: none;
-}
-
-.header-nav a:hover,
-.header-nav a[aria-current="page"] {
-  opacity: 1;
-  text-decoration: underline;
-  text-decoration-color: #ffc857;
-  text-underline-offset: 0.22em;
-}
-
-.page {
-  padding: 38px 0 56px;
-}
-
-.eyebrow {
-  color: var(--accent);
-  font-size: 0.8rem;
-  font-weight: 750;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin: 0 0 8px;
-}
-
-h1 {
-  font-size: clamp(1.9rem, 4.6vw, 2.8rem);
-  line-height: 1.12;
-  margin: 0 0 10px;
-  letter-spacing: -0.02em;
-}
-
-.lead {
-  color: var(--muted);
-  font-size: 1.04rem;
-  max-width: 68ch;
-  margin: 0 0 22px;
-}
-
-.meta {
-  display: flex;
-  gap: 10px 18px;
-  flex-wrap: wrap;
-  align-items: center;
-  color: var(--muted);
-  font-size: 0.86rem;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: 10px 0;
-  margin: 0 0 24px;
-}
-
-.legal {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: clamp(18px, 4vw, 34px);
-}
-
-.legal section + section {
-  margin-top: 28px;
-}
-
-.legal h2 {
-  font-size: 1.08rem;
-  margin: 0 0 8px;
-  letter-spacing: -0.01em;
-}
-
-.legal p {
-  margin: 0 0 10px;
-  max-width: 75ch;
-}
-
-.legal p:last-child {
-  margin-bottom: 0;
-}
-
-.notice {
-  border-left: 4px solid #ffc857;
-  background: color-mix(in srgb, #ffc857 16%, transparent);
-  border-radius: 0 10px 10px 0;
-  padding: 12px 14px;
-  margin: 20px 0;
-  font-size: 0.94rem;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 14px;
-  margin-top: 22px;
-}
-
-.card {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 18px;
-  text-decoration: none;
-  color: var(--text);
-  transition: border-color 120ms ease, transform 120ms ease;
-}
-
-.card:hover {
-  border-color: var(--accent);
-  transform: translateY(-2px);
-}
-
-.card strong {
-  display: block;
-  margin-bottom: 4px;
-}
-
-.card span {
-  color: var(--muted);
-  font-size: 0.92rem;
-}
-
-.site-footer {
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 0.86rem;
-}
-
-.site-footer__inner {
-  padding: 22px 0 32px;
-  display: flex;
-  gap: 8px 18px;
-  flex-wrap: wrap;
-  justify-content: space-between;
-}
-
-.lang-switch {
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  font-size: 0.9rem;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
+    color-scheme: light;
+    --bg: #f6f7fb;
+    --surface: #ffffff;
+    --surface-2: #f0f2f8;
+    --text: #161a2b;
+    --muted: #5b6478;
+    --line: #dfe3ee;
+    --brand: #6d4aff;
+    --brand-2: #00a99b;
+    --brand-ink: #3b1fd1;
+    --radius: 16px;
+    --shadow: 0 10px 30px rgba(20, 25, 50, .06);
   }
 
-  .card {
-    transition: none;
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e17;
+      --surface: #121725;
+      --surface-2: #171e30;
+      --text: #e9ecf6;
+      --muted: #a3adc4;
+      --line: #26304a;
+      --brand: #9b86ff;
+      --brand-2: #3ee0cf;
+      --brand-ink: #c9bcff;
+      --shadow: 0 10px 30px rgba(0, 0, 0, .25);
+    }
   }
-}
 
-@media print {
-  .site-header,
-  .site-footer,
-  .lang-switch {
-    display: none;
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
   }
 
   body {
-    background: #fff;
-    color: #000;
-  }
-
-  .legal {
-    border: 0;
-    padding: 0;
-  }
-
-  .page {
-    width: 100%;
-    padding: 0;
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
 
   a {
-    color: #000;
+    color: var(--brand-ink);
+    text-decoration-thickness: .08em;
+    text-underline-offset: .18em;
   }
-}
+  a:hover { text-decoration-thickness: .14em; }
 
-  </style>
+  :focus-visible {
+    outline: 3px solid var(--brand);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  [hidden] { display: none !important; }
+
+  .wrap {
+    width: min(1120px, calc(100% - 2.5rem));
+    margin-inline: auto;
+  }
+
+  /* Header */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    padding: 3.25rem 0 2.75rem;
+    color: #fff;
+    background:
+      radial-gradient(1100px 520px at 88% -18%, rgba(62, 224, 207, .30), transparent 62%),
+      linear-gradient(135deg, #1b1040 0%, #3a20a8 55%, #0b7f7a 100%);
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: .28;
+    background-image: radial-gradient(rgba(255, 255, 255, .16) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .hero .wrap { position: relative; z-index: 1; }
+
+  .topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    font-weight: 750;
+    letter-spacing: .02em;
+    font-size: 1.05rem;
+  }
+  .logo {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #ffffff, #cdc4ff);
+    color: #2a146e;
+    font-weight: 900;
+    font-size: 1.02rem;
+    letter-spacing: -.04em;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .22);
+  }
+
+  .lang-switch {
+    display: inline-flex;
+    padding: 3px;
+    gap: 3px;
+    border: 1px solid rgba(255, 255, 255, .28);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .10);
+    backdrop-filter: blur(8px);
+  }
+  .lang-switch button {
+    appearance: none;
+    border: 0;
+    cursor: pointer;
+    border-radius: 999px;
+    padding: .42rem .8rem;
+    background: transparent;
+    color: rgba(255, 255, 255, .82);
+    font: inherit;
+    font-size: .82rem;
+    font-weight: 650;
+    line-height: 1;
+  }
+  .lang-switch button:hover { color: #fff; background: rgba(255, 255, 255, .12); }
+  .lang-switch button[aria-pressed="true"] {
+    color: #24135c;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+  }
+
+  .eyebrow {
+    margin: 2.3rem 0 .35rem;
+    font-size: .78rem;
+    font-weight: 750;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, .72);
+  }
+  .hero-sub {
+    max-width: 62ch;
+    margin: 0;
+    font-size: 1.08rem;
+    color: rgba(255, 255, 255, .92);
+  }
+
+  /* Page */
+  main { padding: 2.5rem 0 4rem; }
+
+  .page-head { margin-bottom: 1.5rem; }
+  .kicker {
+    margin: 0 0 .35rem;
+    font-size: .78rem;
+    font-weight: 750;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--brand-ink);
+  }
+  h1 {
+    margin: 0 0 .75rem;
+    font-size: clamp(2rem, 4.5vw, 2.9rem);
+    line-height: 1.12;
+    letter-spacing: -.035em;
+  }
+  .lead {
+    max-width: 72ch;
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.06rem;
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: 1.1rem;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    padding: .34rem .68rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--muted);
+    font-size: .78rem;
+    line-height: 1.3;
+  }
+
+  .callout {
+    margin: 1.5rem 0 2rem;
+    padding: 1.25rem 1.4rem;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--brand);
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(109, 74, 255, .07), rgba(0, 169, 155, .07));
+  }
+  .callout strong {
+    display: block;
+    margin-bottom: .4rem;
+    font-size: .95rem;
+  }
+  .callout ul {
+    margin: .25rem 0 0;
+    padding-left: 1.2rem;
+  }
+  .callout li { margin: .32rem 0; }
+  .callout li::marker { color: var(--brand-2); }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  .toc {
+    position: sticky;
+    top: 1.25rem;
+    align-self: start;
+    padding: 1rem 1.05rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+  .toc-title {
+    margin: 0 0 .45rem;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .toc li { margin: .08rem 0; }
+  .toc a {
+    display: block;
+    padding: .28rem .38rem;
+    border-radius: 7px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .86rem;
+    line-height: 1.35;
+  }
+  .toc a:hover {
+    color: var(--text);
+    background: var(--surface-2);
+  }
+
+  .content { min-width: 0; }
+  .content section { scroll-margin-top: 1.5rem; }
+  .content h2 {
+    margin: 2.4rem 0 .65rem;
+    padding-top: .2rem;
+    font-size: 1.34rem;
+    line-height: 1.3;
+    letter-spacing: -.015em;
+  }
+  .content section:first-child h2 { margin-top: 0; }
+  .content h3 {
+    margin: 1.5rem 0 .4rem;
+    font-size: 1.04rem;
+    line-height: 1.35;
+  }
+  .content p { margin: .72rem 0; }
+  .content ul, .content ol {
+    margin: .7rem 0;
+    padding-left: 1.25rem;
+  }
+  .content li { margin: .34rem 0; }
+  .content li::marker { color: var(--brand-2); }
+  .content strong { font-weight: 700; }
+
+  code {
+    padding: .1em .35em;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: var(--surface-2);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    font-size: .86em;
+    overflow-wrap: anywhere;
+  }
+
+  .table-wrap {
+    margin: 1rem 0 1.25rem;
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+    -webkit-overflow-scrolling: touch;
+  }
+  table {
+    width: 100%;
+    min-width: 660px;
+    border-collapse: collapse;
+    font-size: .91rem;
+  }
+  th, td {
+    padding: .72rem .85rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--line);
+  }
+  th {
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+  }
+  tbody tr:last-child td { border-bottom: 0; }
+  td { color: var(--text); }
+
+  .note {
+    padding: .9rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--muted);
+    font-size: .9rem;
+  }
+
+  .contact {
+    margin-top: 1rem;
+    padding: 1.25rem 1.35rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+  .contact p { margin: .4rem 0; }
+
+  .footer {
+    padding: 1.5rem 0 2rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .82rem;
+  }
+  .footer p { margin: .25rem 0; }
+
+  @media (max-width: 920px) {
+    .layout { grid-template-columns: 1fr; gap: 1.5rem; }
+    .toc { position: static; }
+    .toc ol { columns: 2; column-gap: 1.5rem; }
+    .toc li { break-inside: avoid; }
+  }
+
+  @media (max-width: 620px) {
+    .hero { padding: 2.25rem 0 2rem; }
+    .topline { align-items: flex-start; flex-direction: column; }
+    .eyebrow { margin-top: 1.7rem; }
+    .hero-sub { font-size: .98rem; }
+    main { padding-top: 1.9rem; }
+    .toc ol { columns: 1; }
+    .meta { gap: .4rem; }
+    .table-wrap { border-radius: 10px; }
+  }
+
+  @media print {
+    .hero { color: #000; background: none; padding: 0 0 1rem; }
+    .hero::after, .lang-switch, .toc { display: none !important; }
+    body { background: #fff; color: #000; font-size: 11pt; }
+    .wrap { width: 100%; }
+    .layout { display: block; }
+    .callout, .contact, .table-wrap { box-shadow: none; }
+    a { color: #000; }
+    .content section { break-inside: avoid; }
+  }
+
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="brand" href="https://rickrock666.github.io/">RickRock666 <span>Studios</span></a>
-      <nav class="header-nav" aria-label="Documentos">
-        <a href="#terminos" aria-current="page">Términos</a>
-        <a href="#privacidad">Privacidad</a>
-      </nav>
+  <header class="hero">
+    <div class="wrap">
+      <div class="topline">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">DL</span>
+          <span>DianaLive</span>
+        </div>
+      </div>
+      <p class="eyebrow">Documento legal</p>
+      <p class="hero-sub">Términos de uso y política de privacidad de la app DianaLive para Android.</p>
     </div>
   </header>
 
-  <main class="page">
-    <p class="eyebrow">DianaLive</p>
-    <h1>Términos y privacidad</h1>
-    <p class="lead">Reglas de uso y datos de la app DianaLive para Android.</p>
-
-    <div class="meta">
-      <span>App: DianaLive</span>
-      <span>Paquete: com.rickrock666.dianalive</span>
-      <span>Última actualización: 13 de diciembre de 2026</span>
+  <main class="wrap">
+    <div class="page-head">
+      <p class="kicker">DianaLive</p>
+      <h1>Términos y privacidad</h1>
+      <p class="lead">Reglas de uso y datos de la app DianaLive para Android.</p>
+      <div class="meta">
+        <span class="chip">App: DianaLive</span>
+        <span class="chip">Paquete: com.rickrock666.dianalive</span>
+        <span class="chip">Última actualización: 13 de diciembre de 2026</span>
+      </div>
     </div>
 
-    <div class="notice">
-      <strong>En resumen:</strong> DianaLive usa tu cuenta de Google para iniciar sesión y
-      sincronizar tokens y VIP. Tus reglas, sonidos y ajustes se quedan en tu teléfono.
-      Los anuncios y las compras los procesan Google y Google Play. No vendemos tus datos.
+    <div class="callout">
+      <strong>En resumen</strong>
+      <ul>
+        <li>Usamos tu cuenta de Google para iniciar sesión y sincronizar tokens y VIP.</li>
+        <li>Tus reglas, sonidos y ajustes se quedan en tu teléfono.</li>
+        <li>Google Play procesa las compras y Google AdMob muestra los anuncios.</li>
+        <li>No vendemos tus datos ni creamos perfiles publicitarios propios.</li>
+      </ul>
     </div>
 
-    <article class="legal">
-      <section id="terminos">
-        <h2>1. Términos y condiciones</h2>
-        <p>DianaLive es una app independiente para creadores de TikTok Live. No está afiliada
-          ni patrocinada por TikTok. Úsala de forma legal y respetuosa: no la uses para acoso,
-          spam, contenido ilegal ni para incumplir las normas de TikTok.</p>
-        <p>Tú configuras las reglas, sonidos, voces y alertas. Las reglas y los sonidos se
-          ejecutan en tu teléfono; eres responsable de los derechos de los archivos que importes
-          y de lo que se muestre o diga en tus transmisiones.</p>
-        <p>Los anuncios recompensados son opcionales. Los tokens y el estado VIP se explican en
-          la app. La suscripción VIP se procesa con Google Play, se renueva automáticamente y
-          puedes cancelarla desde Google Play; el precio y las condiciones aparecen en la ficha
-          de Play.</p>
-        <p>Puedes eliminar tu cuenta en Ajustes y tus reglas o sonidos desde la app. La app se
-          ofrece «tal como está»; no garantizamos que TikTok o la app funcionen sin
-          interrupciones. En la medida permitida por la ley, no somos responsables de daños
-          indirectos o del uso indebido de la app.</p>
-        <p>Podemos actualizar estos términos; la versión vigente estará en esta página. El uso
-          continuado después de un cambio implica que los aceptas. Contacto:
-          <a href="mailto:omar.alba.castillo@gmail.com">omar.alba.castillo@gmail.com</a>.</p>
-        <p><a href="#privacidad">Ver la política de privacidad</a></p>
-      </section>
+    <div class="layout">
+      <nav class="toc" aria-label="Contenido">
+        <p class="toc-title">Contenido</p>
+        <ol>
+          <li><a href="#terminos">Términos y condiciones</a></li>
+          <li><a href="#privacidad">Política de privacidad</a></li>
+        </ol>
+      </nav>
 
-      <section id="privacidad">
-        <h2>2. Política de privacidad</h2>
-        <p><strong>Qué datos usamos.</strong> Tu cuenta de Google (identificador, correo, nombre
-          y foto si Google los comparte) para iniciar sesión; tus ajustes, reglas y sonidos se
-          guardan en tu teléfono; el saldo de tokens y el estado VIP se guardan en Cloudflare;
-          Google Play procesa las compras; Google AdMob recibe datos técnicos y tu identificador
-          de publicidad para mostrar y medir anuncios.</p>
-        <p><strong>Para qué.</strong> Para que la app funcione, sincronizar tokens y VIP, mostrar
-          anuncios, atender soporte y prevenir fraude. No vendemos tus datos ni creamos perfiles
-          publicitarios propios.</p>
-        <p><strong>Dónde y con quién.</strong> En tu teléfono; en Cloudflare (servidor de la app);
-          en Google (Sign-In, Play y AdMob); y en TikTok, que recibe la conexión técnica para leer
-          los eventos públicos de la sala. Esos servicios tienen sus propias políticas.</p>
-        <p><strong>Cuánto tiempo.</strong> La cuenta y el saldo hasta que borres la cuenta; los
-          ajustes y sonidos hasta que borres los datos o desinstales. Si eliminas la cuenta, se
-          guarda un bloqueo de 30 días para evitar un registro inmediato. Las compras y los
-          anuncios se rigen por Google.</p>
-        <p><strong>Tus opciones.</strong> Puedes borrar tu cuenta en Ajustes, borrar los datos de
-          la app, restablecer tu identificador de publicidad en Android, cambiar tu consentimiento
-          de anuncios en Ajustes &gt; Opciones de privacidad y escribirnos para ejercer tus
-          derechos de acceso, corrección o eliminación. La app no está dirigida a menores de 13
-          años.</p>
-        <p><strong>Contacto.</strong>
-          <a href="mailto:omar.alba.castillo@gmail.com">omar.alba.castillo@gmail.com</a>.</p>
-      </section>
-    </article>
+      <div class="content">
+        <section id="terminos">
+          <h2>1. Términos y condiciones</h2>
+          <p>DianaLive es una app independiente para creadores de TikTok Live. No está afiliada ni patrocinada por TikTok. Úsala de forma legal y respetuosa: no la uses para acoso, spam, contenido ilegal ni para incumplir las normas de TikTok.</p>
+          <p>Tú configuras las reglas, sonidos, voces y alertas. Las reglas y los sonidos se ejecutan en tu teléfono; eres responsable de los derechos de los archivos que importes y de lo que se muestre o diga en tus transmisiones.</p>
+          <p>Los anuncios recompensados son opcionales. Los tokens y el estado VIP se explican en la app. La suscripción VIP se procesa con Google Play, se renueva automáticamente y puedes cancelarla desde Google Play; el precio y las condiciones aparecen en la ficha de Play.</p>
+          <p>Puedes eliminar tu cuenta en Ajustes y tus reglas o sonidos desde la app. La app se ofrece «tal como está»; no garantizamos que TikTok o la app funcionen sin interrupciones. En la medida permitida por la ley, no somos responsables de daños indirectos o del uso indebido de la app.</p>
+          <p>Podemos actualizar estos términos; la versión vigente estará en esta página. El uso continuado después de un cambio implica que los aceptas.</p>
+          <p><a href="#privacidad">Ver la política de privacidad</a></p>
+        </section>
+
+        <section id="privacidad">
+          <h2>2. Política de privacidad</h2>
+
+          <h3>Qué datos usamos</h3>
+          <p>Tu cuenta de Google (identificador, correo, nombre y foto si Google los comparte) para iniciar sesión; tus ajustes, reglas y sonidos se guardan en tu teléfono; el saldo de tokens y el estado VIP se guardan en Cloudflare; Google Play procesa las compras; Google AdMob recibe datos técnicos y tu identificador de publicidad para mostrar y medir anuncios.</p>
+
+          <h3>Para qué</h3>
+          <p>Para que la app funcione, sincronizar tokens y VIP, mostrar anuncios, atender soporte y prevenir fraude. No vendemos tus datos ni creamos perfiles publicitarios propios.</p>
+
+          <h3>Dónde y con quién</h3>
+          <p>En tu teléfono; en Cloudflare (servidor de la app); en Google (Sign-In, Play y AdMob); y en TikTok, que recibe la conexión técnica para leer los eventos públicos de la sala. Esos servicios tienen sus propias políticas. Puedes consultar la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">política de Google</a>, la <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">información de anuncios de Google</a> y la <a href="https://www.tiktok.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">política de TikTok</a>.</p>
+
+          <h3>Cuánto tiempo</h3>
+          <p>La cuenta y el saldo hasta que borres la cuenta; los ajustes y sonidos hasta que borres los datos o desinstales. Si eliminas la cuenta, se guarda un bloqueo de 30 días para evitar un registro inmediato. Las compras y los anuncios se rigen por Google.</p>
+
+          <h3>Tus opciones</h3>
+          <p>Puedes borrar tu cuenta en Ajustes, borrar los datos de la app, restablecer tu identificador de publicidad en Android, cambiar tu consentimiento de anuncios en Ajustes &gt; Opciones de privacidad y escribirnos para ejercer tus derechos de acceso, corrección o eliminación. La app no está dirigida a menores de 13 años.</p>
+
+          <h3>Contacto</h3>
+          <div class="contact">
+            <p><strong>Responsable:</strong> Omar Alba (RickRock666 Studios)</p>
+            <p><strong>Correo:</strong> <a href="mailto:omar.alba.castillo@gmail.com">omar.alba.castillo@gmail.com</a></p>
+            <p><strong>App:</strong> DianaLive (<code>com.rickrock666.dianalive</code>)</p>
+          </div>
+        </section>
+      </div>
+    </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <span>© 2026 RickRock666 Studios · DianaLive</span>
-      <nav class="lang-switch" aria-label="Enlaces">
-        <a href="https://rickrock666.github.io/">Sitio</a>
-      </nav>
+  <footer class="footer">
+    <div class="wrap">
+      <p>© 2026 RickRock666 Studios · DianaLive</p>
+      <p><a href="https://rickrock666.github.io/">Sitio</a> · <a href="mailto:omar.alba.castillo@gmail.com">Contacto</a></p>
     </div>
   </footer>
 </body>
